@@ -43,6 +43,7 @@ namespace rwa2 {
          * @return true if there is a wall in the given direction in the cell
          * @return false if there is no wall in the given direction in the cell
          */
+        void print_m_walls();
         bool is_wall(int direction) const ;
 
         /**
